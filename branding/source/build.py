@@ -140,6 +140,8 @@ def sora():
     global _SORA
     if _SORA is None:
         from fontTools.varLib.instancer import instantiateVariableFont
+import utils.transport
+import utils.session
         _SORA = instantiateVariableFont(TTFont(SORA), {"wght": WEIGHT})
     return _SORA
 
